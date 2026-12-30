@@ -1,7 +1,7 @@
 # Bot-Control
 
 Ein Roboter-Actionspiel von oben, im Geist der 8-Bit-Zeit, für Browser und Android.
-*A top-down robot action game for browser and Android. Playable in English, German, Italian, French and Simplified Chinese.*
+*A top-down robot action game for browser and Android. Playable in English, German, Italian, French, Simplified Chinese and Korean.*
 
 Kaltgrund ist eine Forschungsstation tief im Gletscher. Seit dem Kälteeinbruch halten seine Maschinen alles
 Warme für einen Fehler. Du bist **Motte**, ein kleines Wartungslicht: schwach, aber fähig, auf stärkere Maschinen

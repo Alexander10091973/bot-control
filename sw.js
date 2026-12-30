@@ -1,6 +1,6 @@
 // Service Worker der Web-App: Netz zuerst, damit Updates sofort ankommen; ohne Netz aus dem Speicher.
 // Version und Dateiliste prüft test/install.test.js.
-const CACHE = 'kaltlicht-2.8.1';
+const CACHE = 'kaltlicht-2.9.0';
 const FILES = [
   'index.html',
   'style.css',
@@ -33,6 +33,7 @@ const FILES = [
   'src/lang/fr.js',
   'src/lang/index.js',
   'src/lang/it.js',
+  'src/lang/ko.js',
   'src/lang/zh.js',
 ];
 

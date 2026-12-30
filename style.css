@@ -133,3 +133,5 @@ p { margin: 0; text-wrap: pretty; }
   #hud:not(.touch) #use { right: 50%; transform: translateX(50%); bottom: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { .low i { animation: none; } }
+/* Koreanisch trennt an Leerzeichen, nicht mitten im Wort */
+:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
